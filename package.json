@@ -1,0 +1,22 @@
+{
+  "name": "cat-wrokshop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alis-g/cat-wrokshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/alis-g/cat-wrokshop/issues"
+  },
+  "homepage": "https://github.com/alis-g/cat-wrokshop#readme"
+}

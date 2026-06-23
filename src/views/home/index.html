@@ -21,8 +21,8 @@
             </ul>
         </nav>
         <h1>Cat Shelter</h1>
-        <form action="/search">
-            <input type="text">
+        <form action="/search" method="GET">
+            <input type="text" name="name" value="{{name}}">
             <button type="button">Search</button>
         </form>
     </header>
@@ -84,7 +84,7 @@
             </ul>
         </section>
     </main>
-
+    <script src="/src/index.js" type="module"></script>
 </body>
 
 </html>
